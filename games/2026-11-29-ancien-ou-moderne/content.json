@@ -1,0 +1,43 @@
+{
+  "title": "Ancien ou Moderne ?",
+  "theme": "Objets de maison d'avant / d'aujourd'hui",
+  "hook": "Y'en a un que personne ne classe du bon côté 👀",
+  "categoryA": "Ancien",
+  "categoryB": "Moderne",
+  "items": [
+    {
+      "label": "Minitel",
+      "side": "A"
+    },
+    {
+      "label": "Enceinte connectée",
+      "side": "B"
+    },
+    {
+      "label": "Magnétoscope",
+      "side": "A"
+    },
+    {
+      "label": "Robot aspirateur",
+      "side": "B"
+    },
+    {
+      "label": "Téléphone à cadran",
+      "side": "A"
+    },
+    {
+      "label": "Liseuse",
+      "side": "B"
+    },
+    {
+      "label": "Machine à écrire",
+      "side": "A"
+    },
+    {
+      "label": "Montre connectée",
+      "side": "B"
+    }
+  ],
+  "date": "2026-11-29",
+  "engine": "tri"
+}
