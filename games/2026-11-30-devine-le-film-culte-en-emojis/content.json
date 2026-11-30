@@ -1,0 +1,89 @@
+{
+  "title": "Devine le film culte en émojis",
+  "theme": "films cultes du cinéma",
+  "hook": "Tu trouves le dernier avant tes potes ? 👀",
+  "questions": [
+    {
+      "q": "🚢🧊",
+      "choices": [
+        "Pirates des Caraïbes",
+        "Titanic",
+        "En pleine tempête",
+        "Le Chant de la mer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🦖🏝️",
+      "choices": [
+        "Godzilla",
+        "King Kong",
+        "Jurassic Park",
+        "L'Île mystérieuse"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "👽🚲",
+      "choices": [
+        "E.T. l'extra-terrestre",
+        "Men in Black",
+        "Interstellar",
+        "La Guerre des mondes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🦈🏖️",
+      "choices": [
+        "Le Grand Bleu",
+        "Océans",
+        "Piranha",
+        "Les Dents de la mer"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "💊🕶️",
+      "choices": [
+        "Inception",
+        "Matrix",
+        "Blade Runner",
+        "Tron"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🤖🔫⏳",
+      "choices": [
+        "Terminator",
+        "RoboCop",
+        "Transformers",
+        "I, Robot"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "⏰🚗⚡",
+      "choices": [
+        "Fast and Furious",
+        "Taxi",
+        "Retour vers le futur",
+        "Cars"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🐒🗼",
+      "choices": [
+        "Godzilla",
+        "La Planète des singes",
+        "Tarzan",
+        "King Kong"
+      ],
+      "answer": 3
+    }
+  ],
+  "date": "2026-11-30",
+  "engine": "emoji-guess"
+}
