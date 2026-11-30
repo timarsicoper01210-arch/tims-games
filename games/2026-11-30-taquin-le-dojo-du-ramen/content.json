@@ -1,0 +1,17 @@
+{
+  "title": "Taquin : le dojo du ramen",
+  "theme": "Ramen japonais",
+  "hook": "Le bol est mélangé 🍜 Tu remets chaque garniture à sa place en moins de 30 coups ?",
+  "tiles": [
+    "🍜",
+    "🥚",
+    "🌽",
+    "🧄",
+    "🦐",
+    "🥬",
+    "🌶️",
+    "🥢"
+  ],
+  "date": "2026-11-30",
+  "engine": "taquin"
+}
