@@ -1,0 +1,33 @@
+{
+  "title": "Mot mystère : odeurs de boulangerie",
+  "theme": "Boulangerie",
+  "hook": "Personne ne trouve le plus long… et toi ? 🥐",
+  "words": [
+    {
+      "word": "BAGUETTE",
+      "hint": "Pain long et croustillant de 250 grammes"
+    },
+    {
+      "word": "CROISSANT",
+      "hint": "Viennoiserie feuilletée au beurre, en forme de lune"
+    },
+    {
+      "word": "FOUR",
+      "hint": "Chambre brûlante où la pâte devient dorée"
+    },
+    {
+      "word": "PETRIN",
+      "hint": "Grande cuve à bras qui malaxe la pâte"
+    },
+    {
+      "word": "LEVAIN",
+      "hint": "Pâte fermentée vivante qui fait gonfler sans levure"
+    },
+    {
+      "word": "FARINE",
+      "hint": "Poudre blanche de blé moulu, base de la pâte"
+    }
+  ],
+  "date": "2026-11-30",
+  "engine": "mot-mystere"
+}
