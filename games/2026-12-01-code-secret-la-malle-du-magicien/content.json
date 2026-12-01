@@ -1,0 +1,15 @@
+{
+  "title": "Code secret : la malle du magicien",
+  "theme": "Magie et prestidigitation",
+  "hook": "Un seul ordre ouvre la malle 🎩 Tu le perces avant moi ?",
+  "symbols": [
+    "🎩",
+    "🐇",
+    "🃏",
+    "🪄",
+    "🔮",
+    "🤫"
+  ],
+  "date": "2026-12-01",
+  "engine": "code-secret"
+}
