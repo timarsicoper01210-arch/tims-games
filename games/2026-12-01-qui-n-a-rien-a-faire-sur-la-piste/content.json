@@ -1,0 +1,63 @@
+{
+  "title": "Qui n'a rien à faire sur la piste ?",
+  "theme": "Patinoire et sports de glace",
+  "hook": "Trois vont ensemble, un seul traîne : tu le repères avant moi ? 👀",
+  "rounds": [
+    {
+      "rule": "Sports pratiqués sur la glace",
+      "odd": "Beach-volley",
+      "others": [
+        "Hockey sur glace",
+        "Curling",
+        "Patinage artistique"
+      ]
+    },
+    {
+      "rule": "Équipement du gardien de hockey",
+      "odd": "Tuba",
+      "others": [
+        "Masque",
+        "Jambières",
+        "Gant bloqueur"
+      ]
+    },
+    {
+      "rule": "Figures du patinage artistique",
+      "odd": "Smash",
+      "others": [
+        "Axel",
+        "Salchow",
+        "Pirouette"
+      ]
+    },
+    {
+      "rule": "Matériel du curling",
+      "odd": "Raquette",
+      "others": [
+        "Pierre de granit",
+        "Balai",
+        "Maison"
+      ]
+    },
+    {
+      "rule": "Parties d'une patinoire",
+      "odd": "Filet de but au sol",
+      "others": [
+        "Ligne bleue",
+        "Rond central",
+        "Banc des pénalités"
+      ]
+    },
+    {
+      "rule": "Sports de glisse sur glace",
+      "odd": "Ski alpin",
+      "others": [
+        "Bobsleigh",
+        "Luge",
+        "Skeleton"
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "engine": "odd-one-out"
+}
