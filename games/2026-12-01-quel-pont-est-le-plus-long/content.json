@@ -1,0 +1,43 @@
+{
+  "title": "Quel pont est le plus long ?",
+  "theme": "ponts célèbres du monde",
+  "hook": "Golden Gate ou Viaduc de Millau : tu paries lequel passe devant ? 🌉",
+  "question": "Lequel est le plus long ?",
+  "unit": "m",
+  "items": [
+    {
+      "label": "Pont de l'Øresund",
+      "value": 7845
+    },
+    {
+      "label": "Akashi-Kaikyō (Japon)",
+      "value": 3911
+    },
+    {
+      "label": "Golden Gate (USA)",
+      "value": 2737
+    },
+    {
+      "label": "Viaduc de Millau",
+      "value": 2460
+    },
+    {
+      "label": "Pont de Normandie",
+      "value": 2141
+    },
+    {
+      "label": "Tower Bridge (Londres)",
+      "value": 244
+    },
+    {
+      "label": "Pont Neuf (Paris)",
+      "value": 232
+    },
+    {
+      "label": "Ponte Vecchio (Florence)",
+      "value": 95
+    }
+  ],
+  "date": "2026-12-01",
+  "engine": "duel"
+}
