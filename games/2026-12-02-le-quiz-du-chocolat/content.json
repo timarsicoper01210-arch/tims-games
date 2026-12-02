@@ -1,0 +1,89 @@
+{
+  "title": "Le quiz du chocolat",
+  "theme": "chocolat",
+  "hook": "Y'en a un qui piège tout le monde. Tu le repères ? 🍫",
+  "questions": [
+    {
+      "q": "De quel arbre vient le chocolat ?",
+      "choices": [
+        "Le cacaoyer",
+        "Le caféier",
+        "Le bananier",
+        "Le palmier"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Comment appelle-t-on le gras extrait de la fève ?",
+      "choices": [
+        "Lait de cacao",
+        "Beurre de cacao",
+        "Huile de cacao",
+        "Crème de cacao"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quel pays est le premier producteur de cacao ?",
+      "choices": [
+        "Brésil",
+        "Ghana",
+        "Côte d'Ivoire",
+        "Indonésie"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Que contient le chocolat blanc ?",
+      "choices": [
+        "De la poudre de cacao",
+        "Des fèves torréfiées",
+        "Du cacao cru",
+        "Pas de poudre de cacao"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Quelle substance du chocolat est toxique pour le chien ?",
+      "choices": [
+        "La théobromine",
+        "La caséine",
+        "La pectine",
+        "La kératine"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quelle civilisation buvait le cacao avant l'arrivée des Européens ?",
+      "choices": [
+        "Les Vikings",
+        "Les Aztèques",
+        "Les Romains",
+        "Les Égyptiens"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Comment s'appellent les graines du cacaoyer ?",
+      "choices": [
+        "Des noyaux",
+        "Des gousses",
+        "Des fèves",
+        "Des grains"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Quelle étape développe les arômes avant le séchage ?",
+      "choices": [
+        "Le moulage",
+        "Le tempérage",
+        "Le conchage",
+        "La fermentation"
+      ],
+      "answer": 3
+    }
+  ],
+  "date": "2026-12-02",
+  "engine": "quiz"
+}
