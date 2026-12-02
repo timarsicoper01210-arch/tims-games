@@ -1,0 +1,22 @@
+{
+  "title": "Avance seulement sur les épices",
+  "theme": "épices et condiments",
+  "hook": "Y'en a un qui n'est pas une épice. Tu le vois en premier ? 👀",
+  "rule": "les épices",
+  "good": [
+    "🌶️",
+    "🧄",
+    "🫚",
+    "🧂",
+    "🌿"
+  ],
+  "bad": [
+    "🍋",
+    "🥒",
+    "🍅",
+    "🧅",
+    "🥔"
+  ],
+  "date": "2026-12-02",
+  "engine": "chemin"
+}
