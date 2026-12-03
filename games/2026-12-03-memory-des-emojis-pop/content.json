@@ -1,0 +1,17 @@
+{
+  "title": "Memory des Emojis Pop",
+  "theme": "émojis populaires",
+  "hook": "Tu trouves la paire qui me fait rire ? 😂",
+  "pairs": [
+    "😂",
+    "🔥",
+    "🎉",
+    "💯",
+    "✨",
+    "💥",
+    "😎",
+    "👑"
+  ],
+  "date": "2026-12-03",
+  "engine": "memory"
+}
