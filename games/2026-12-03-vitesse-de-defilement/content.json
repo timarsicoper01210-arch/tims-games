@@ -1,0 +1,14 @@
+{
+  "title": "Vitesse de défilement",
+  "theme": "Vitesse d'animation",
+  "hook": "Du plus lent au plus rapide... tu les trouves tous ?",
+  "items": [
+    "Crayon",
+    "Feutre",
+    "Stylo à bille",
+    "Tablette graphique",
+    "Écran d'ordinateur"
+  ],
+  "date": "2026-12-03",
+  "engine": "ranking"
+}
