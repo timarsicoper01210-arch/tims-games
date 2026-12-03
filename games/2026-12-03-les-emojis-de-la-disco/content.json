@@ -1,0 +1,18 @@
+{
+  "title": "Les emojis de la disco",
+  "theme": "Événements de la nuit",
+  "hook": "Quel élément ne devrait pas être ici ? 🕺",
+  "symboles": [
+    "🕺",
+    "🍸",
+    "🎧",
+    "🌌",
+    "🪩",
+    "💃",
+    "🪄",
+    "🪨",
+    "🎉"
+  ],
+  "date": "2026-12-03",
+  "engine": "differences"
+}
