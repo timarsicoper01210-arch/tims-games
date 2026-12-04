@@ -1,0 +1,33 @@
+{
+  "title": "Les sports mélangés",
+  "theme": "sports",
+  "hook": "Ce sport mélangé, tu le trouves avant moi ? 🏅",
+  "items": [
+    {
+      "word": "TENNIS",
+      "hint": "Raquette, filet et balle jaune"
+    },
+    {
+      "word": "RUGBY",
+      "hint": "Ballon ovale et plaquages"
+    },
+    {
+      "word": "BOXE",
+      "hint": "Se pratique avec des gants sur un ring"
+    },
+    {
+      "word": "NATATION",
+      "hint": "Crawl, brasse et papillon"
+    },
+    {
+      "word": "FOOTBALL",
+      "hint": "Onze joueurs par équipe et un ballon rond"
+    },
+    {
+      "word": "JUDO",
+      "hint": "Art martial qui se pratique en kimono"
+    }
+  ],
+  "date": "2026-12-04",
+  "engine": "scramble"
+}
