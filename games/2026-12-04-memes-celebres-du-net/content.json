@@ -1,0 +1,33 @@
+{
+  "title": "Mèmes célèbres du net",
+  "theme": "Culture internet",
+  "hook": "Tu reconnais ces mèmes ? Relie chaque image à son célèbre personnage !",
+  "pairs": [
+    {
+      "left": "DRAGON",
+      "right": "FLOP"
+    },
+    {
+      "left": "CHIEN",
+      "right": "DOGGO"
+    },
+    {
+      "left": "SALUT",
+      "right": "WAVES"
+    },
+    {
+      "left": "POV",
+      "right": "POV"
+    },
+    {
+      "left": "FLEUR",
+      "right": "BLOOM"
+    },
+    {
+      "left": "MORT",
+      "right": "RIP"
+    }
+  ],
+  "date": "2026-12-04",
+  "engine": "relie"
+}
