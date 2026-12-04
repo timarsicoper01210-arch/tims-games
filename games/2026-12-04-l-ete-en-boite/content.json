@@ -1,0 +1,17 @@
+{
+  "title": "L'été en boîte",
+  "theme": "boîtes de conserve",
+  "hook": "Tu trouves le mot qui sent le citron ? 🍋",
+  "words": [
+    "SARDINE",
+    "THON",
+    "LIMONADE",
+    "CONFITURE",
+    "SAUCISSE",
+    "LARD",
+    "POIREAU",
+    "CHOU"
+  ],
+  "date": "2026-12-04",
+  "engine": "word-search"
+}
