@@ -1,0 +1,14 @@
+{
+  "title": "Écho du dojo des sushis",
+  "theme": "Le comptoir à sushis",
+  "hook": "Ta mémoire lâche avant la 4e ? 🍣",
+  "items": [
+    "🍣",
+    "🍤",
+    "🥢",
+    "🍵",
+    "🐟"
+  ],
+  "date": "2026-12-05",
+  "engine": "echo"
+}
