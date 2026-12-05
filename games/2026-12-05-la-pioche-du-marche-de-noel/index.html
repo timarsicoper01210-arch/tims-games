@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>La pioche du marché de Noël — La pioche</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="La pioche gratuit du jour : Le marché de Noël. Il reste un mot caché dans ces lettres. Tu le vois avant moi ? 🎄">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.pc-list { display:flex; flex-direction:column; gap:6px; width:100%; margin-bottom:10px; }
+.pc-row { background:var(--card); border-radius:10px; padding:8px 10px; font-weight:700; letter-spacing:.18em; font-size:clamp(.9rem,4.5vw,1.2rem); }
+.pc-row.done { outline:2px solid var(--ok); }
+.pc-slot { min-height:48px; display:flex; align-items:center; justify-content:center; border:2px dashed var(--accent); border-radius:12px; font-weight:700; letter-spacing:.2em; font-size:clamp(1rem,6vw,1.5rem); margin-bottom:10px; }
+.pc-pool { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; width:100%; }
+.pc-tile { aspect-ratio:1; border:0; border-radius:10px; background:var(--card); color:var(--text); box-shadow:inset 0 0 0 2px var(--accent); font-weight:700; font-size:clamp(.9rem,5vw,1.3rem); cursor:pointer; }
+.pc-tile.used { opacity:.25; }
+.pc-actions { display:flex; gap:8px; margin-top:10px; width:100%; }
+.pc-btn { flex:1; border:0; border-radius:10px; padding:12px 8px; background:var(--card); color:var(--text); font-weight:700; font-size:1rem; cursor:pointer; }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>

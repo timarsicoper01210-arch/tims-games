@@ -1,0 +1,14 @@
+{
+  "title": "La pioche du marché de Noël",
+  "theme": "Le marché de Noël",
+  "hook": "Il reste un mot caché dans ces lettres. Tu le vois avant moi ? 🎄",
+  "words": [
+    "SAPIN",
+    "PAIN",
+    "VIN",
+    "NEIGE",
+    "GANT"
+  ],
+  "date": "2026-12-05",
+  "engine": "pioche"
+}
