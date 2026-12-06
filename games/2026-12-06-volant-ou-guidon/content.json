@@ -1,0 +1,43 @@
+{
+  "title": "Volant ou Guidon ?",
+  "theme": "Deux roues ou quatre roues",
+  "hook": "Le dernier piège fait tomber tout le monde… et toi ? 🏍️",
+  "categoryA": "2 roues",
+  "categoryB": "4 roues",
+  "items": [
+    {
+      "label": "Scooter",
+      "side": "A"
+    },
+    {
+      "label": "Camion de pompiers",
+      "side": "B"
+    },
+    {
+      "label": "Vélo de course",
+      "side": "A"
+    },
+    {
+      "label": "Kart",
+      "side": "B"
+    },
+    {
+      "label": "Trottinette",
+      "side": "A"
+    },
+    {
+      "label": "Tracteur",
+      "side": "B"
+    },
+    {
+      "label": "Moto de cross",
+      "side": "A"
+    },
+    {
+      "label": "Bus scolaire",
+      "side": "B"
+    }
+  ],
+  "date": "2026-12-06",
+  "engine": "tri"
+}
