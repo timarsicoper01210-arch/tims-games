@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Qui suis-je ? Le plateau de fromages — Qui suis-je ?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Qui suis-je ? gratuit du jour : Fromages du monde. Personne ne trouve le dernier au premier indice… et toi ? 🧀">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.qs-step { margin:0 0 8px; font-size:.85rem; opacity:.7; }
+.qs-clues { list-style:none; margin:0 0 10px; padding:0; display:flex; flex-direction:column; gap:8px; width:100%; }
+.qs-clues li { background:var(--card); border-radius:12px; padding:10px 12px; line-height:1.35; }
+.qs-more { width:100%; margin:0 0 14px; padding:10px; border:0; border-radius:12px; background:var(--accent); color:var(--text); font-size:1rem; font-weight:700; cursor:pointer; }
+.qs-more:disabled { opacity:.4; cursor:default; }
+.qs-options { display:flex; flex-direction:column; gap:8px; width:100%; }
+.qs-opt { padding:14px 12px; border:0; border-radius:12px; background:var(--card); color:var(--text); font-size:1.05rem; font-weight:700; cursor:pointer; }
+.qs-opt:disabled { cursor:default; }
+.qs-opt.qs-bad { outline:2px solid #e05a5a; opacity:.5; }
+.qs-opt.qs-out { opacity:.35; text-decoration:line-through; }
+.qs-opt.qs-good { outline:2px solid var(--ok); }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>

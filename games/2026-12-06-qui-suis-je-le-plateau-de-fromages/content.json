@@ -1,0 +1,49 @@
+{
+  "title": "Qui suis-je ? Le plateau de fromages",
+  "theme": "Fromages du monde",
+  "hook": "Personne ne trouve le dernier au premier indice… et toi ? 🧀",
+  "enigmes": [
+    {
+      "indice1": "On me fabrique avec du lait de brebis, jamais de vache.",
+      "indice2": "Je mûris dans les caves d'un village du sud de la France.",
+      "indice3": "Mes veines bleues naissent dans les caves de l'Aveyron.",
+      "reponse": "Le roquefort",
+      "piege1": "Le gorgonzola",
+      "piege2": "Le munster"
+    },
+    {
+      "indice1": "À l'origine, je viens du lait de bufflonne d'Italie du Sud.",
+      "indice2": "On me vend en boule, conservée dans un liquide blanchâtre.",
+      "indice3": "Je fonds en fils sur la pizza napolitaine.",
+      "reponse": "La mozzarella",
+      "piege1": "La burrata",
+      "piege2": "La ricotta"
+    },
+    {
+      "indice1": "Je suis grec, et ma pâte s'émiette entre les doigts.",
+      "indice2": "Je repose dans une saumure salée qui me conserve.",
+      "indice3": "On me coupe en cubes dans la salade grecque, au concombre.",
+      "reponse": "La feta",
+      "piege1": "Le halloumi",
+      "piege2": "Le pecorino"
+    },
+    {
+      "indice1": "Je suis une meule italienne qui peut vieillir des années.",
+      "indice2": "Ma croûte porte mon nom gravé en pointillés tout autour.",
+      "indice3": "On me râpe sur les pâtes, en copeaux durs et salés.",
+      "reponse": "Le parmesan",
+      "piege1": "L'emmental",
+      "piege2": "Le gouda"
+    },
+    {
+      "indice1": "Je suis normand, et je tiens dans une boîte en bois ronde.",
+      "indice2": "Ma croûte blanche et duveteuse cache un cœur crémeux.",
+      "indice3": "On me passe au four pour y tremper des mouillettes de pain.",
+      "reponse": "Le camembert",
+      "piege1": "Le brie",
+      "piege2": "Le reblochon"
+    }
+  ],
+  "date": "2026-12-06",
+  "engine": "qui-suis-je"
+}
