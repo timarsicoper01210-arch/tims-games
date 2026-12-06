@@ -1,0 +1,89 @@
+{
+  "title": "Devine l'émoji : spécial pâtes",
+  "theme": "pâtes italiennes",
+  "hook": "Le troisième fait tomber tout le monde… et toi ? 🍝",
+  "questions": [
+    {
+      "q": "🎀🍝",
+      "choices": [
+        "Farfalle",
+        "Penne",
+        "Spaghetti",
+        "Lasagne"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🖊️🍝",
+      "choices": [
+        "Fusilli",
+        "Tagliatelle",
+        "Penne",
+        "Ravioli"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🌀🍝",
+      "choices": [
+        "Macaroni",
+        "Fusilli",
+        "Linguine",
+        "Cannelloni"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🥚🥓🧀",
+      "choices": [
+        "Bolognaise",
+        "Pesto",
+        "Carbonara",
+        "Arrabbiata"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🌿🥜🧄",
+      "choices": [
+        "Pesto",
+        "Napolitaine",
+        "Quatre fromages",
+        "Amatriciana"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "📚🧀🥩",
+      "choices": [
+        "Gnocchi",
+        "Risotto",
+        "Cannelloni",
+        "Lasagnes"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "🎁🥟🍝",
+      "choices": [
+        "Orecchiette",
+        "Ravioli",
+        "Rigatoni",
+        "Bucatini"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🌶️😡🍅",
+      "choices": [
+        "Carbonara",
+        "Alfredo",
+        "Arrabbiata",
+        "Puttanesca"
+      ],
+      "answer": 2
+    }
+  ],
+  "date": "2026-12-06",
+  "engine": "emoji-guess"
+}
