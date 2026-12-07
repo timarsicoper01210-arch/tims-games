@@ -1,0 +1,29 @@
+{
+  "title": "Mot mystère : dans la station spatiale",
+  "theme": "Station spatiale",
+  "hook": "Personne ne trouve le plus long… et toi ? 🚀",
+  "words": [
+    {
+      "word": "SAS",
+      "hint": "Petite piece etanche avant de sortir dans le vide"
+    },
+    {
+      "word": "FUSEE",
+      "hint": "Engin qui decolle vers le ciel dans un nuage de feu"
+    },
+    {
+      "word": "HUBLOT",
+      "hint": "Petite fenetre ronde pour regarder la Terre"
+    },
+    {
+      "word": "APESANTEUR",
+      "hint": "Tout flotte, meme le stylo de l'equipage"
+    },
+    {
+      "word": "COMBINAISON",
+      "hint": "Tenue blanche gonflee portee pour la marche dehors"
+    }
+  ],
+  "date": "2026-12-07",
+  "engine": "mot-mystere"
+}
