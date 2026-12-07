@@ -1,0 +1,17 @@
+{
+  "title": "Taquin : le festival de musique",
+  "theme": "Festival de musique",
+  "hook": "Une case vide, tout est mélangé : tu remets l'ordre en moins de 30 coups ? 🎧",
+  "tiles": [
+    "🎤",
+    "🎧",
+    "🎸",
+    "🥁",
+    "🎹",
+    "🎫",
+    "🪩",
+    "🔊"
+  ],
+  "date": "2026-12-07",
+  "engine": "taquin"
+}
