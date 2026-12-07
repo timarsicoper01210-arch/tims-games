@@ -1,0 +1,15 @@
+{
+  "title": "Code secret : les outils du bricoleur",
+  "theme": "Caisse à outils",
+  "hook": "Un seul ordre fonctionne. Personne ne trouve le deuxième du premier coup… et toi ? 🔧",
+  "symbols": [
+    "🔨",
+    "🪛",
+    "🔧",
+    "🪚",
+    "📏",
+    "🔦"
+  ],
+  "date": "2026-12-07",
+  "engine": "code-secret"
+}
