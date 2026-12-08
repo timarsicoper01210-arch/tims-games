@@ -1,0 +1,43 @@
+{
+  "title": "Qui est le plus gros du système solaire ?",
+  "theme": "Système solaire",
+  "hook": "Deux de cette liste sont presque jumeaux… tu vois lesquels ? 🪐",
+  "question": "Lequel est le plus large ?",
+  "unit": "km",
+  "items": [
+    {
+      "label": "Soleil (diamètre)",
+      "value": 1392700
+    },
+    {
+      "label": "Jupiter (diamètre)",
+      "value": 139820
+    },
+    {
+      "label": "Saturne (diamètre)",
+      "value": 116460
+    },
+    {
+      "label": "Uranus (diamètre)",
+      "value": 50724
+    },
+    {
+      "label": "Neptune (diamètre)",
+      "value": 49244
+    },
+    {
+      "label": "Terre (diamètre)",
+      "value": 12742
+    },
+    {
+      "label": "Vénus (diamètre)",
+      "value": 12104
+    },
+    {
+      "label": "Mars (diamètre)",
+      "value": 6779
+    }
+  ],
+  "date": "2026-12-08",
+  "engine": "duel"
+}
