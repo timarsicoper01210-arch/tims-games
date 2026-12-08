@@ -1,0 +1,63 @@
+{
+  "title": "Un seul n'a jamais mis les pieds ici",
+  "theme": "Science du quotidien",
+  "hook": "Trois vont ensemble, un seul se cache. Le dernier piège personne ne le voit… et toi ? 👀",
+  "rounds": [
+    {
+      "rule": "Planètes du système solaire",
+      "odd": "Europe",
+      "others": [
+        "Mars",
+        "Vénus",
+        "Neptune"
+      ]
+    },
+    {
+      "rule": "Métaux",
+      "odd": "Soufre",
+      "others": [
+        "Cuivre",
+        "Zinc",
+        "Plomb"
+      ]
+    },
+    {
+      "rule": "Gaz de l'air que l'on respire",
+      "odd": "Hélium",
+      "others": [
+        "Azote",
+        "Oxygène",
+        "Argon"
+      ]
+    },
+    {
+      "rule": "Os du corps humain",
+      "odd": "Tendon",
+      "others": [
+        "Fémur",
+        "Clavicule",
+        "Rotule"
+      ]
+    },
+    {
+      "rule": "Agrumes",
+      "odd": "Grenade",
+      "others": [
+        "Citron",
+        "Pamplemousse",
+        "Mandarine"
+      ]
+    },
+    {
+      "rule": "Mammifères",
+      "odd": "Manchot",
+      "others": [
+        "Dauphin",
+        "Chauve-souris",
+        "Ornithorynque"
+      ]
+    }
+  ],
+  "date": "2026-12-08",
+  "engine": "odd-one-out"
+}
