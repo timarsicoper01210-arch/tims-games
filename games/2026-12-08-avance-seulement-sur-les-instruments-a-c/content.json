@@ -1,0 +1,22 @@
+{
+  "title": "Avance seulement sur les instruments à cordes",
+  "theme": "instruments de musique",
+  "hook": "Un seul te fait tomber à chaque fois. Tu le vois venir ? 👀",
+  "rule": "les instruments à cordes",
+  "good": [
+    "🎸",
+    "🎻",
+    "🪕",
+    "🎹",
+    "🪗"
+  ],
+  "bad": [
+    "🎺",
+    "🥁",
+    "🪘",
+    "🎷",
+    "🪈"
+  ],
+  "date": "2026-12-08",
+  "engine": "chemin"
+}
