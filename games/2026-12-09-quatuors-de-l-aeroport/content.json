@@ -1,0 +1,45 @@
+{
+  "title": "Quatuors de l'aéroport",
+  "theme": "L'aéroport",
+  "hook": "Un mot n'est pas dans la famille qu'on croit. Tu le repères avant moi ? ✈️",
+  "groups": [
+    {
+      "label": "Dans le cockpit",
+      "items": [
+        "Manche",
+        "Altimètre",
+        "Palonnier",
+        "Variomètre"
+      ]
+    },
+    {
+      "label": "Pièces de l'avion",
+      "items": [
+        "Aileron",
+        "Hublot",
+        "Fuselage",
+        "Dérive"
+      ]
+    },
+    {
+      "label": "Compagnies aériennes",
+      "items": [
+        "Ryanair",
+        "Emirates",
+        "Lufthansa",
+        "Air France"
+      ]
+    },
+    {
+      "label": "Avant d'embarquer",
+      "items": [
+        "Douane",
+        "Portique",
+        "Passeport",
+        "Embarquement"
+      ]
+    }
+  ],
+  "date": "2026-12-09",
+  "engine": "quatuors"
+}

@@ -1,0 +1,22 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Quatuors de l'aéroport — Quatuors</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Quatuors gratuit du jour : L'aéroport. Un mot n'est pas dans la famille qu'on croit. Tu le repères avant moi ? ✈️">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.qt-solved { display:flex; flex-direction:column; gap:6px; width:100%; }
+.qt-row { border:2px solid var(--ok); border-radius:12px; padding:6px 8px; text-align:center; }
+.qt-row b { display:block; font-size:.8rem; letter-spacing:.02em; }
+.qt-row span { font-size:.78rem; opacity:.85; }
+.qt-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; width:100%; margin:8px 0; }
+.qt-tile { min-height:62px; border:0; border-radius:10px; background:var(--card); color:var(--text); font-size:clamp(.6rem,2.8vw,.85rem); font-weight:600; line-height:1.15; padding:4px 2px; cursor:pointer; overflow-wrap:anywhere; }
+.qt-tile.sel { box-shadow:inset 0 0 0 3px var(--ok); font-weight:800; }
+.qt-tile.peek { background:#ffd166; color:#111; }
+.qt-tile.shake { animation:qt-shake .3s; }
+@keyframes qt-shake { 25% { transform:translateX(-5px); } 75% { transform:translateX(5px); } }
+.qt-bar { display:flex; align-items:center; gap:10px; width:100%; }
+.qt-go { flex:1; padding:12px; border:0; border-radius:12px; background:var(--accent); color:var(--text); font-weight:700; font-size:1rem; cursor:pointer; }
+.qt-go[disabled] { opacity:.45; }
+.qt-miss { font-size:.85rem; opacity:.75; white-space:nowrap; }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>
