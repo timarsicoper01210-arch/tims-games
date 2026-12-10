@@ -1,0 +1,89 @@
+{
+  "title": "Le quiz des manchots",
+  "theme": "manchots",
+  "hook": "Tout le monde se plante sur celle du bec... et toi ? 🐧",
+  "questions": [
+    {
+      "q": "Sur quel continent vivent les manchots empereurs ?",
+      "choices": [
+        "Antarctique",
+        "Arctique",
+        "Afrique",
+        "Asie"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quelle est la plus grande espèce de manchot ?",
+      "choices": [
+        "Le manchot royal",
+        "Le manchot papou",
+        "Le manchot empereur",
+        "Le gorfou"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Que fait un manchot que ne fait pas un pingouin ?",
+      "choices": [
+        "Il nage",
+        "Il pond des œufs",
+        "Il ne vole pas",
+        "Il mange du poisson"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Chez le manchot empereur, qui garde l'œuf sur ses pattes ?",
+      "choices": [
+        "Le mâle",
+        "La femelle",
+        "Les deux à tour de rôle",
+        "Aucun des deux"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Comment un manchot se déplace-t-il vite sur la glace ?",
+      "choices": [
+        "En courant",
+        "En sautant",
+        "En volant",
+        "En glissant sur le ventre"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De quoi se nourrissent principalement les manchots ?",
+      "choices": [
+        "Algues",
+        "Poissons et krill",
+        "Insectes",
+        "Graines"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Comment appelle-t-on un groupe de manchots serrés ?",
+      "choices": [
+        "Une meute",
+        "Une colonie",
+        "Un troupeau",
+        "Une horde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quel manchot vit près de l'équateur ?",
+      "choices": [
+        "Le manchot des Galápagos",
+        "Le manchot empereur",
+        "Le manchot d'Adélie",
+        "Le gorfou sauteur"
+      ],
+      "answer": 0
+    }
+  ],
+  "date": "2026-12-10",
+  "engine": "quiz"
+}
