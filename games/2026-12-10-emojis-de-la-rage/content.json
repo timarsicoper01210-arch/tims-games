@@ -1,0 +1,14 @@
+{
+  "title": "Émojis de la rage",
+  "theme": "Émojis",
+  "hook": "Du plus calme au plus furieux : tu les reconnaîtras tous ?",
+  "items": [
+    "😊",
+    "😤",
+    "😡",
+    "🤬",
+    "💀"
+  ],
+  "date": "2026-12-10",
+  "engine": "ranking"
+}
