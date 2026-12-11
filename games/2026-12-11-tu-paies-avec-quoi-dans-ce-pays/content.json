@@ -1,0 +1,41 @@
+{
+  "title": "Tu paies avec quoi dans ce pays ?",
+  "theme": "Monnaies du monde",
+  "hook": "Il y en a un que tout le monde se trompe… et toi ? 💸",
+  "pairs": [
+    {
+      "left": "JAPON",
+      "right": "YEN"
+    },
+    {
+      "left": "INDE",
+      "right": "ROUPIE"
+    },
+    {
+      "left": "SUISSE",
+      "right": "FRANC"
+    },
+    {
+      "left": "MEXIQUE",
+      "right": "PESO"
+    },
+    {
+      "left": "POLOGNE",
+      "right": "ZLOTY"
+    },
+    {
+      "left": "TURQUIE",
+      "right": "LIVRE"
+    },
+    {
+      "left": "CHINE",
+      "right": "YUAN"
+    },
+    {
+      "left": "CANADA",
+      "right": "DOLLAR"
+    }
+  ],
+  "date": "2026-12-11",
+  "engine": "relie"
+}
