@@ -1,0 +1,33 @@
+{
+  "title": "Les objets de la discothèque",
+  "theme": "discothèque",
+  "hook": "Tu trouves l'objet de la discothèque que je cherche ? 🎶",
+  "items": [
+    {
+      "word": "DJSET",
+      "hint": "Table de mixage et platines"
+    },
+    {
+      "word": "LAMPE",
+      "hint": "Crée des effets de lumière sur la piste"
+    },
+    {
+      "word": "MICRO",
+      "hint": "Utilisé pour parler en direct"
+    },
+    {
+      "word": "BALAI",
+      "hint": "Pour nettoyer la piste après la soirée"
+    },
+    {
+      "word": "BOOTH",
+      "hint": "Espace pour les DJ et les invités"
+    },
+    {
+      "word": "SPEAK",
+      "hint": "Appareil qui amplifie la voix"
+    }
+  ],
+  "date": "2026-12-11",
+  "engine": "scramble"
+}
