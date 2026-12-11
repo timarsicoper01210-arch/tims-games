@@ -1,0 +1,19 @@
+{
+  "title": "Qui a cassé l'imprimante ?",
+  "theme": "Le matériel de bureau",
+  "hook": "Il y en a un que personne ne repère du premier coup… toi non plus ? 🖨️",
+  "symboles": [
+    "🖨️",
+    "📎",
+    "✂️",
+    "📌",
+    "🖇️",
+    "📏",
+    "🗂️",
+    "✏️",
+    "📠",
+    "🧮"
+  ],
+  "date": "2026-12-11",
+  "engine": "differences"
+}
