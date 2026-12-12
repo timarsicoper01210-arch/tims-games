@@ -1,0 +1,14 @@
+{
+  "title": "Écho du laboratoire de chimie",
+  "theme": "Le labo de chimie",
+  "hook": "Le labo s'allume dans le désordre : ta mémoire tient ou elle explose ? 🧪",
+  "items": [
+    "🧪",
+    "🔬",
+    "🧲",
+    "🧤",
+    "⚗️"
+  ],
+  "date": "2026-12-12",
+  "engine": "echo"
+}
