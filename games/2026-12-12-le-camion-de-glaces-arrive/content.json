@@ -1,0 +1,17 @@
+{
+  "title": "Le camion de glaces arrive",
+  "theme": "glaces et sorbets",
+  "hook": "Il y en a un que personne ne voit du premier coup 🍦",
+  "words": [
+    "CORNET",
+    "SORBET",
+    "VANILLE",
+    "NAPPAGE",
+    "MENTHE",
+    "BATONNET",
+    "GLACON",
+    "PISTACHE"
+  ],
+  "date": "2026-12-12",
+  "engine": "word-search"
+}
