@@ -1,0 +1,49 @@
+{
+  "title": "Qui suis-je ? Un félin sauvage",
+  "theme": "Félins sauvages",
+  "hook": "Personne ne reconnaît le dernier félin du premier coup… et toi ? 🐆",
+  "enigmes": [
+    {
+      "indice1": "Mes griffes ne se rétractent presque pas.",
+      "indice2": "Je m'épuise après une course de moins d'une minute.",
+      "indice3": "Aucun animal terrestre ne court plus vite que moi.",
+      "reponse": "Le guépard",
+      "piege1": "Le léopard",
+      "piege2": "Le serval"
+    },
+    {
+      "indice1": "Sous ma fourrure rayée, ma peau porte les mêmes rayures.",
+      "indice2": "Contrairement à mes cousins, j'adore nager.",
+      "indice3": "Je suis le plus grand félin sauvage du monde.",
+      "reponse": "Le tigre",
+      "piege1": "Le puma",
+      "piege2": "Le caracal"
+    },
+    {
+      "indice1": "Je vis en groupe alors que mes cousins chassent seuls.",
+      "indice2": "Seuls les mâles de mon espèce portent une crinière.",
+      "indice3": "On me surnomme le roi des animaux.",
+      "reponse": "Le lion",
+      "piege1": "La panthère des neiges",
+      "piege2": "L'ocelot"
+    },
+    {
+      "indice1": "Des pinceaux de poils noirs ornent le bout de mes oreilles.",
+      "indice2": "Mes larges pattes me servent de raquettes dans la neige.",
+      "indice3": "Mon nom sert à dire qu'on a une vue perçante.",
+      "reponse": "Le lynx",
+      "piege1": "Le chat sauvage",
+      "piege2": "Le margay"
+    },
+    {
+      "indice1": "Mes taches forment des rosettes avec un point au centre.",
+      "indice2": "Ma mâchoire broie même les carapaces de tortues.",
+      "indice3": "Je suis le plus grand félin des Amériques.",
+      "reponse": "Le jaguar",
+      "piege1": "Le chat de Pallas",
+      "piege2": "Le jaguarondi"
+    }
+  ],
+  "date": "2026-12-13",
+  "engine": "qui-suis-je"
+}
