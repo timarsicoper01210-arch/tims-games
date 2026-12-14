@@ -1,0 +1,89 @@
+{
+  "title": "Devine l'émoji : la météo",
+  "theme": "météo et ciel",
+  "hook": "Le troisième piège tout le monde… et toi ? 🌦️",
+  "questions": [
+    {
+      "q": "⛈️⚡",
+      "choices": [
+        "Brouillard",
+        "Orage",
+        "Canicule",
+        "Verglas"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🌈☀️🌧️",
+      "choices": [
+        "Arc-en-ciel",
+        "Éclipse",
+        "Aurore",
+        "Mirage"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "❄️🏠",
+      "choices": [
+        "Pluie fine",
+        "Grêle",
+        "Flocon de neige",
+        "Rosée"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🌪️🏚️",
+      "choices": [
+        "Avalanche",
+        "Tsunami",
+        "Séisme",
+        "Tornade"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "🌫️🚗",
+      "choices": [
+        "Brouillard",
+        "Nuage",
+        "Fumée",
+        "Vapeur"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "☀️🥵💧",
+      "choices": [
+        "Mousson",
+        "Canicule",
+        "Printemps",
+        "Dégel"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🧊🛣️",
+      "choices": [
+        "Bruine",
+        "Verglas",
+        "Averse",
+        "Embellie"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🌙⭐☁️",
+      "choices": [
+        "Nuit étoilée",
+        "Aube",
+        "Crépuscule",
+        "Éclipse"
+      ],
+      "answer": 0
+    }
+  ],
+  "date": "2026-12-14",
+  "engine": "emoji-guess"
+}
