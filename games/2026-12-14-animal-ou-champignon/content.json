@@ -1,0 +1,43 @@
+{
+  "title": "Animal ou champignon ?",
+  "theme": "Vivant : animal ou champignon",
+  "hook": "Celui du milieu piège tout le monde… et toi ? 🍄",
+  "categoryA": "Animal",
+  "categoryB": "Champignon",
+  "items": [
+    {
+      "label": "Éponge de mer",
+      "side": "A"
+    },
+    {
+      "label": "Levure de boulanger",
+      "side": "B"
+    },
+    {
+      "label": "Corail",
+      "side": "A"
+    },
+    {
+      "label": "Truffe",
+      "side": "B"
+    },
+    {
+      "label": "Méduse",
+      "side": "A"
+    },
+    {
+      "label": "Moisissure du bleu",
+      "side": "B"
+    },
+    {
+      "label": "Ver de terre",
+      "side": "A"
+    },
+    {
+      "label": "Amanite tue-mouches",
+      "side": "B"
+    }
+  ],
+  "date": "2026-12-14",
+  "engine": "tri"
+}
