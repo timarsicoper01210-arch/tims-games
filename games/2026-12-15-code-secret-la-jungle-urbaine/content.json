@@ -1,0 +1,15 @@
+{
+  "title": "Code secret : la jungle urbaine",
+  "theme": "Villes et street art",
+  "hook": "Dans quel ordre ces symboles dévoilent le secret de la ville ?",
+  "symbols": [
+    "🎨",
+    "🌆",
+    "🚇",
+    "🌳",
+    "🖼️",
+    "🚴"
+  ],
+  "date": "2026-12-15",
+  "engine": "code-secret"
+}
