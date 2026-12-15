@@ -1,0 +1,17 @@
+{
+  "title": "Taquin : les fruits d'été",
+  "theme": "Fruits d'été",
+  "hook": "Huit fruits, une case vide : tu remets tout en ordre en moins de 30 coups ?",
+  "tiles": [
+    "🍉",
+    "🍓",
+    "🍑",
+    "🍍",
+    "🥭",
+    "🍒",
+    "🍇",
+    "🍌"
+  ],
+  "date": "2026-12-15",
+  "engine": "taquin"
+}
