@@ -1,0 +1,33 @@
+{
+  "title": "Mot mystère : L'été en ville",
+  "theme": "été en ville",
+  "hook": "Il brille sous le soleil, il ne se refroidit jamais 🌞",
+  "words": [
+    {
+      "word": "KIOSQUE",
+      "hint": "Petit local de vente en plein air"
+    },
+    {
+      "word": "PISCINE",
+      "hint": "Endroit pour nager en plein été"
+    },
+    {
+      "word": "ICECREAM",
+      "hint": "Dessert sucré qui fond sous la langue"
+    },
+    {
+      "word": "CHAUSSURE",
+      "hint": "Ce que tu enlèves pour marcher pieds nus"
+    },
+    {
+      "word": "SUNGLASSES",
+      "hint": "Accessoire pour protéger les yeux en plein jour"
+    },
+    {
+      "word": "SUNSET",
+      "hint": "Moment où le ciel se teinte de rouge et d'orange"
+    }
+  ],
+  "date": "2026-12-15",
+  "engine": "mot-mystere"
+}
