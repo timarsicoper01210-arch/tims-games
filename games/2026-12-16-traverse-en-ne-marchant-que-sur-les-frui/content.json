@@ -1,0 +1,22 @@
+{
+  "title": "Traverse en ne marchant que sur les fruits",
+  "theme": "fruits et légumes",
+  "hook": "La tomate, fruit ou légume ? Le débat est lancé en commentaire 👀",
+  "rule": "les fruits",
+  "good": [
+    "🍎",
+    "🍌",
+    "🍓",
+    "🍒",
+    "🍇"
+  ],
+  "bad": [
+    "🥕",
+    "🥦",
+    "🌽",
+    "🥬",
+    "🧅"
+  ],
+  "date": "2026-12-16",
+  "engine": "chemin"
+}
