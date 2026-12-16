@@ -1,0 +1,35 @@
+{
+  "title": "À quelle vitesse dérape le TikToker ?",
+  "theme": "vitesse de glissade",
+  "hook": "Tu crois savoir qui glisse le plus vite ? Réfléchis avant de répondre 👀",
+  "question": "Lequel glisse le plus vite ?",
+  "unit": "km/h",
+  "items": [
+    {
+      "label": "Chien sur neige",
+      "value": 40
+    },
+    {
+      "label": "Chat sur carrelage",
+      "value": 35
+    },
+    {
+      "label": "Personne sur glace",
+      "value": 30
+    },
+    {
+      "label": "Grenouille sur feuille",
+      "value": 25
+    },
+    {
+      "label": "Pigeon sur toit",
+      "value": 20
+    },
+    {
+      "label": "Serpent sur sol",
+      "value": 15
+    }
+  ],
+  "date": "2026-12-16",
+  "engine": "duel"
+}
