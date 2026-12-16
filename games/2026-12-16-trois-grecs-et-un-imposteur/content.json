@@ -1,0 +1,54 @@
+{
+  "title": "Trois Grecs et un imposteur",
+  "theme": "Mythologie grecque",
+  "hook": "Un seul n'est pas grec… tu le démasques avant la fin ? ⚡",
+  "rounds": [
+    {
+      "rule": "Dieux de l'Olympe",
+      "odd": "Jupiter",
+      "others": [
+        "Zeus",
+        "Héra",
+        "Athéna"
+      ]
+    },
+    {
+      "rule": "Créatures de la mythologie grecque",
+      "odd": "Yéti",
+      "others": [
+        "Minotaure",
+        "Centaure",
+        "Cyclope"
+      ]
+    },
+    {
+      "rule": "Héros de la mythologie grecque",
+      "odd": "Thor",
+      "others": [
+        "Achille",
+        "Ulysse",
+        "Persée"
+      ]
+    },
+    {
+      "rule": "Lieux des mythes grecs",
+      "odd": "Valhalla",
+      "others": [
+        "Olympe",
+        "Styx",
+        "Labyrinthe"
+      ]
+    },
+    {
+      "rule": "Épreuves d'Héraclès",
+      "odd": "Excalibur",
+      "others": [
+        "Hydre de Lerne",
+        "Lion de Némée",
+        "Écuries d'Augias"
+      ]
+    }
+  ],
+  "date": "2026-12-16",
+  "engine": "odd-one-out"
+}
