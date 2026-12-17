@@ -1,0 +1,45 @@
+{
+  "title": "Quatuors de la ruche",
+  "theme": "Les abeilles et le miel",
+  "hook": "Un des quatuors piège tout le monde. Tu le repères avant moi ? 🐝",
+  "groups": [
+    {
+      "label": "Habitants de la ruche",
+      "items": [
+        "Reine",
+        "Ouvrière",
+        "Faux bourdon",
+        "Larve"
+      ]
+    },
+    {
+      "label": "Matériel d'apiculteur",
+      "items": [
+        "Enfumoir",
+        "Lève-cadre",
+        "Hausse",
+        "Voile"
+      ]
+    },
+    {
+      "label": "Produits de la ruche",
+      "items": [
+        "Miel",
+        "Cire",
+        "Propolis",
+        "Gelée royale"
+      ]
+    },
+    {
+      "label": "Fleurs à butiner",
+      "items": [
+        "Lavande",
+        "Acacia",
+        "Tilleul",
+        "Colza"
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "engine": "quatuors"
+}
