@@ -1,0 +1,89 @@
+{
+  "title": "Quiz des légendes de la télé",
+  "theme": "télévision",
+  "hook": "Tu connais les premiers visages de la télé ? 👀",
+  "questions": [
+    {
+      "q": "Quel animateur a présidé le premier jeu télévisé de l'histoire, « Le juste prix » ?",
+      "choices": [
+        "Michel Sardou",
+        "Jean-Pierre Foucault",
+        "Pierre Desproges",
+        "Alain Weill"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Qui a été le premier présentateur du journal télévisé « 20 heures » ?",
+      "choices": [
+        "Jean-Pierre Pernaut",
+        "Jean-Luc Lagarce",
+        "Michel Denisot",
+        "Gérard Lebovici"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Quel acteur a joué le rôle de Patrick, le personnage principal de « Plus belle la vie » ?",
+      "choices": [
+        "Pierre Richard",
+        "Patrick Bruel",
+        "Michel Serrault",
+        "Gérard Depardieu"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Qui a interprété le personnage de « Tonton » dans « Les Petits Fous » ?",
+      "choices": [
+        "Michel Serrault",
+        "Gérard Depardieu",
+        "Jean-Pierre Cassel",
+        "Alain Delon"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quelle actrice a incarné « La femme de ménage » dans la série « La Vie de Château » ?",
+      "choices": [
+        "Isabelle Adjani",
+        "Catherine Deneuve",
+        "Françoise Dorin",
+        "Sophie Marceau"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Quel animateur a présenté « Star Academy » lors de sa première saison en 2001 ?",
+      "choices": [
+        "Jean-Pierre Foucault",
+        "Pierre Lescarbeaux",
+        "Raphaël Poirée",
+        "Laurent Ruquier"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Qui a été le premier présentateur de « L'Émission du samedi soir » ?",
+      "choices": [
+        "Jean-Pierre Foucault",
+        "Alain Duhamel",
+        "Michel Drucker",
+        "Gérard Depardieu"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Quel comédien a joué le rôle de « Léon » dans la série « Léon, le chef » ?",
+      "choices": [
+        "Gérard Depardieu",
+        "Michel Serrault",
+        "Alain Chabat",
+        "Jean Reno"
+      ],
+      "answer": 1
+    }
+  ],
+  "date": "2026-12-17",
+  "engine": "quiz"
+}
