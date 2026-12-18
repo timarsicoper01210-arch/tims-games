@@ -1,0 +1,37 @@
+{
+  "title": "Les héros et leur ville",
+  "theme": "Super-héros",
+  "hook": "Tu trouves la ville du dernier avant moi ? 👀",
+  "pairs": [
+    {
+      "left": "BATMAN",
+      "right": "GOTHAM"
+    },
+    {
+      "left": "SUPERMAN",
+      "right": "METROPOLIS"
+    },
+    {
+      "left": "SPIDER-MAN",
+      "right": "NEW YORK"
+    },
+    {
+      "left": "BLACK PANTHER",
+      "right": "WAKANDA"
+    },
+    {
+      "left": "AQUAMAN",
+      "right": "ATLANTIDE"
+    },
+    {
+      "left": "THOR",
+      "right": "ASGARD"
+    },
+    {
+      "left": "WONDER WOMAN",
+      "right": "THEMYSCIRA"
+    }
+  ],
+  "date": "2026-12-18",
+  "engine": "relie"
+}
