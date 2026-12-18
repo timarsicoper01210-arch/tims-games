@@ -1,0 +1,15 @@
+{
+  "title": "Le Bureau des objets perdus",
+  "theme": "Objets perdus",
+  "hook": "Du plus petit au plus grand : personne ne cale sur le troisième, et toi ?",
+  "items": [
+    "Clé USB",
+    "Trousseau",
+    "Portefeuille",
+    "Parapluie",
+    "Sac à dos",
+    "Valise"
+  ],
+  "date": "2026-12-18",
+  "engine": "ranking"
+}
