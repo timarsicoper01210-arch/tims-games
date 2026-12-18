@@ -1,0 +1,19 @@
+{
+  "title": "Le bureau du cordonnier",
+  "theme": "Cordonnerie et chaussures",
+  "hook": "Deux ateliers, une paire qui a bougé : tu la vois avant la fin ? 👞",
+  "symboles": [
+    "👞",
+    "👟",
+    "🥾",
+    "👢",
+    "👡",
+    "🩴",
+    "🧦",
+    "🪡",
+    "👠",
+    "🧰"
+  ],
+  "date": "2026-12-18",
+  "engine": "differences"
+}
