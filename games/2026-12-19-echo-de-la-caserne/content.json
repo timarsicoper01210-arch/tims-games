@@ -1,0 +1,14 @@
+{
+  "title": "Écho de la caserne",
+  "theme": "Les pompiers",
+  "hook": "Personne ne tient la suite jusqu'au bout… et toi ? 🚒",
+  "items": [
+    "🚒",
+    "🔥",
+    "🧯",
+    "🚨",
+    "💧"
+  ],
+  "date": "2026-12-19",
+  "engine": "echo"
+}
