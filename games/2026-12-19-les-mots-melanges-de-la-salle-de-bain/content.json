@@ -1,0 +1,33 @@
+{
+  "title": "Les mots mélangés de la salle de bain",
+  "theme": "salle de bain",
+  "hook": "Personne ne trouve le dernier mot... et toi ? 🪥",
+  "items": [
+    {
+      "word": "MIROIR",
+      "hint": "Tu t'y regardes pour vérifier ta tête le matin"
+    },
+    {
+      "word": "SERVIETTE",
+      "hint": "Tissu éponge pour se sécher après le bain"
+    },
+    {
+      "word": "RASOIR",
+      "hint": "Lame qui sert à enlever la barbe"
+    },
+    {
+      "word": "SAVON",
+      "hint": "Il mousse pour laver les mains"
+    },
+    {
+      "word": "PEIGNE",
+      "hint": "Petit outil à dents pour démêler les cheveux"
+    },
+    {
+      "word": "SHAMPOING",
+      "hint": "Liquide parfumé pour laver les cheveux"
+    }
+  ],
+  "date": "2026-12-19",
+  "engine": "scramble"
+}
