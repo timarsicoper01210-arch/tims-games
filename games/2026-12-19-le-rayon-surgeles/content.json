@@ -1,0 +1,17 @@
+{
+  "title": "Le rayon surgelés",
+  "theme": "surgelés",
+  "hook": "Y en a un que personne ne voit du premier coup… et toi ? 🧊",
+  "words": [
+    "GIVRE",
+    "PIZZA",
+    "GLACON",
+    "FRITES",
+    "EPINARD",
+    "TIROIR",
+    "CONGELE",
+    "SORBET"
+  ],
+  "date": "2026-12-19",
+  "engine": "word-search"
+}
