@@ -1,0 +1,18 @@
+{
+  "title": "Rallume le photomaton",
+  "theme": "Le photomaton",
+  "hook": "Trois photos, un rideau, et déjà le noir. Tu rallumes tout sans paniquer ? 📸",
+  "cells": [
+    "📸",
+    "🪞",
+    "🎞️",
+    "💡",
+    "🪙",
+    "🩵",
+    "🖼️",
+    "⏱️",
+    "🟥"
+  ],
+  "date": "2026-12-20",
+  "engine": "lampes"
+}

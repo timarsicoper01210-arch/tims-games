@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Rallume le photomaton — Tout allumer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Tout allumer gratuit du jour : Le photomaton. Trois photos, un rideau, et déjà le noir. Tu rallumes tout sans paniquer ? 📸">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.lp-rule { text-align:center; opacity:.8; margin:0 0 10px; }
+.lp-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; width:100%; max-width:340px; margin:0 auto; }
+.lp-cell { aspect-ratio:1; border:0; border-radius:14px; font-size:clamp(1.2rem,9vw,2.2rem); font-weight:700; cursor:pointer; transition:background .15s, opacity .15s; }
+.lp-cell.on { background:#ffd166; color:#111; box-shadow:0 0 12px rgba(255,209,102,.55); }
+.lp-cell.off { background:var(--card); color:var(--text); opacity:.45; filter:grayscale(1); }
+.lp-cell.hint { outline:3px dashed var(--ok); outline-offset:2px; }
+.lp-status { text-align:center; font-weight:700; margin:12px 0 4px; }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>
