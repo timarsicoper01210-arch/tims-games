@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Le setup du gamer — Le compte juste</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Le compte juste gratuit du jour : matériel gaming. Le total doit tomber pile, ni plus ni moins. Tu y arrives du premier coup ? 🎮">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.cj-step { color:var(--muted); margin:0; }
+.cj-target { font-size:1.7rem; font-weight:700; margin:0; text-align:center; }
+.cj-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; width:100%; }
+.cj-item { display:flex; flex-direction:column; gap:4px; background:var(--card); color:var(--text); border:2px solid transparent; border-radius:12px; padding:12px 8px; font-size:.95rem; cursor:pointer; }
+.cj-item.on { border-color:var(--accent); }
+.cj-item.peek { border-color:#ffd166; }
+.cj-price { font-weight:700; color:var(--muted); }
+.cj-item.on .cj-price { color:var(--text); }
+.cj-total { font-size:1.15rem; font-weight:700; margin:0; }
+.cj-total.ok { color:var(--ok); } .cj-total.over { color:var(--bad); }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>

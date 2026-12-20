@@ -1,0 +1,41 @@
+{
+  "title": "Le setup du gamer",
+  "theme": "matériel gaming",
+  "hook": "Le total doit tomber pile, ni plus ni moins. Tu y arrives du premier coup ? 🎮",
+  "items": [
+    {
+      "name": "Clé USB",
+      "price": 7
+    },
+    {
+      "name": "Câble HDMI",
+      "price": 9
+    },
+    {
+      "name": "Tapis souris",
+      "price": 14
+    },
+    {
+      "name": "Souris",
+      "price": 25
+    },
+    {
+      "name": "Clavier",
+      "price": 32
+    },
+    {
+      "name": "Casque audio",
+      "price": 39
+    },
+    {
+      "name": "Webcam",
+      "price": 48
+    },
+    {
+      "name": "Manette",
+      "price": 55
+    }
+  ],
+  "date": "2026-12-20",
+  "engine": "compte-juste"
+}
