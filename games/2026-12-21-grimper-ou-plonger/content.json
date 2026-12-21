@@ -1,0 +1,43 @@
+{
+  "title": "Grimper ou Plonger ?",
+  "theme": "Montagne ou plongée",
+  "hook": "Un seul te fait descendre… tu repères lequel ? 🤿",
+  "categoryA": "Montagne",
+  "categoryB": "Plongée",
+  "items": [
+    {
+      "label": "Piolet",
+      "side": "A"
+    },
+    {
+      "label": "Tuba",
+      "side": "B"
+    },
+    {
+      "label": "Crampons",
+      "side": "A"
+    },
+    {
+      "label": "Palmes",
+      "side": "B"
+    },
+    {
+      "label": "Corde d'escalade",
+      "side": "A"
+    },
+    {
+      "label": "Bouteille d'air",
+      "side": "B"
+    },
+    {
+      "label": "Baudrier",
+      "side": "A"
+    },
+    {
+      "label": "Combinaison néoprène",
+      "side": "B"
+    }
+  ],
+  "date": "2026-12-21",
+  "engine": "tri"
+}
