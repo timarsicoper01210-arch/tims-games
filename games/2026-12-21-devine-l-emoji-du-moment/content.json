@@ -1,0 +1,89 @@
+{
+  "title": "Devine l'emoji du moment",
+  "theme": "tendances TikTok",
+  "hook": "Quel emoji représente ton moment préféré en ce moment ? 🕵️‍♀️",
+  "questions": [
+    {
+      "q": "🪐🪄",
+      "choices": [
+        "Voyage astral",
+        "Méditation",
+        "Créativité",
+        "Rêve"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🎥🔥",
+      "choices": [
+        "Tendance virale",
+        "Création",
+        "Réaction",
+        "Vidéo"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "💃📱",
+      "choices": [
+        "Dance challenge",
+        "Selfie",
+        "Vidéo",
+        "Trend"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🧠💡",
+      "choices": [
+        "Inspiration",
+        "Rebond",
+        "Création",
+        "Défi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🎶✨",
+      "choices": [
+        "Son viral",
+        "Dance",
+        "Tendance",
+        "Challenge"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🪢🪞",
+      "choices": [
+        "Makeup",
+        "Mode",
+        "Tendance",
+        "Beauté"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "👯‍♀️💥",
+      "choices": [
+        "Tendance",
+        "Groupe",
+        "Viral",
+        "Défi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🎭🪄",
+      "choices": [
+        "Transformation",
+        "Déguisement",
+        "Makeup",
+        "Tendance"
+      ],
+      "answer": 2
+    }
+  ],
+  "date": "2026-12-21",
+  "engine": "emoji-guess"
+}
