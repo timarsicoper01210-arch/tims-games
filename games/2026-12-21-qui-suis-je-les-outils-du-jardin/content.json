@@ -1,0 +1,49 @@
+{
+  "title": "Qui suis-je ? Les outils du jardin",
+  "theme": "Jardinage et potager",
+  "hook": "Trois indices, et il faut deviner. Tu trouves le dernier avant tout le monde ? 🌱",
+  "enigmes": [
+    {
+      "indice1": "J'ai des dents, mais je ne mords personne.",
+      "indice2": "Je rassemble sans jamais rien creuser.",
+      "indice3": "Les feuilles d'automne sont mon travail.",
+      "reponse": "Le râteau",
+      "piege1": "La bêche",
+      "piege2": "La binette"
+    },
+    {
+      "indice1": "Je bois beaucoup pour mieux redonner.",
+      "indice2": "Mon bec est percé de petits trous.",
+      "indice3": "Je fais pleuvoir sur les semis.",
+      "reponse": "L'arrosoir",
+      "piege1": "Le tuyau",
+      "piege2": "La brouette"
+    },
+    {
+      "indice1": "J'ai deux bras et une seule jambe ronde.",
+      "indice2": "Je porte ce qui est trop lourd pour toi.",
+      "indice3": "Terre, cailloux et sacs voyagent dans ma cuve.",
+      "reponse": "La brouette",
+      "piege1": "Le seau",
+      "piege2": "La pelle"
+    },
+    {
+      "indice1": "Je ferme les yeux avant de travailler.",
+      "indice2": "Mes deux lames se croisent en silence.",
+      "indice3": "Je taille les rosiers sans abîmer la tige.",
+      "reponse": "Le sécateur",
+      "piege1": "La scie",
+      "piege2": "La cisaille"
+    },
+    {
+      "indice1": "Je descends là où personne ne regarde.",
+      "indice2": "On m'enfonce avec le pied pour me faire avancer.",
+      "indice3": "Je retourne la terre avant les plantations.",
+      "reponse": "La bêche",
+      "piege1": "La houe",
+      "piege2": "Le plantoir"
+    }
+  ],
+  "date": "2026-12-21",
+  "engine": "qui-suis-je"
+}
