@@ -1,0 +1,17 @@
+{
+  "title": "Taquin : la partie de pêche",
+  "theme": "Pêche en rivière",
+  "hook": "Tout a glissé dans la rivière 🎣 Tu remets l'ordre en moins de 30 coups ?",
+  "tiles": [
+    "🎣",
+    "🐟",
+    "🪱",
+    "🥾",
+    "🧢",
+    "🪣",
+    "🛶",
+    "🌿"
+  ],
+  "date": "2026-12-22",
+  "engine": "taquin"
+}
