@@ -1,0 +1,33 @@
+{
+  "title": "Mot mystère : la station-service de nuit",
+  "theme": "station-service de nuit",
+  "hook": "Celui en 4 lettres bloque tout le monde… et toi ? ⛽",
+  "words": [
+    {
+      "word": "POMPE",
+      "hint": "On y branche le pistolet pour remplir son reservoir"
+    },
+    {
+      "word": "CAFE",
+      "hint": "Boisson chaude du distributeur, salut des longs trajets"
+    },
+    {
+      "word": "GASOIL",
+      "hint": "Carburant des moteurs diesel"
+    },
+    {
+      "word": "RACLETTE",
+      "hint": "Outil a lame souple pour nettoyer le pare-brise"
+    },
+    {
+      "word": "CAISSE",
+      "hint": "Comptoir ou on regle avant de repartir"
+    },
+    {
+      "word": "PNEU",
+      "hint": "On verifie sa pression avec le gonfleur"
+    }
+  ],
+  "date": "2026-12-22",
+  "engine": "mot-mystere"
+}
