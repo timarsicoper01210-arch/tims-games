@@ -1,0 +1,15 @@
+{
+  "title": "Code secret : la panne de courant",
+  "theme": "Panne de courant",
+  "hook": "Trois symboles faciles, un seul qui bloque tout le monde… et toi ? 👀",
+  "symbols": [
+    "🔌",
+    "🔦",
+    "🕯️",
+    "🔋",
+    "💡",
+    "🪫"
+  ],
+  "date": "2026-12-22",
+  "engine": "code-secret"
+}
