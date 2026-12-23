@@ -1,0 +1,63 @@
+{
+  "title": "Qui n'a rien à faire dans la trousse ?",
+  "theme": "Rentrée des classes",
+  "hook": "Trois vont ensemble, un seul se cache : tu le vois ? 👀",
+  "rounds": [
+    {
+      "rule": "Matières scientifiques",
+      "odd": "Philosophie",
+      "others": [
+        "Mathématiques",
+        "Physique",
+        "Biologie"
+      ]
+    },
+    {
+      "rule": "Instruments de géométrie",
+      "odd": "Surligneur",
+      "others": [
+        "Compas",
+        "Rapporteur",
+        "Équerre"
+      ]
+    },
+    {
+      "rule": "Sports pratiqués en gymnase",
+      "odd": "Aviron",
+      "others": [
+        "Basket",
+        "Volley",
+        "Badminton"
+      ]
+    },
+    {
+      "rule": "Langues enseignées au collège",
+      "odd": "Latin",
+      "others": [
+        "Anglais",
+        "Espagnol",
+        "Allemand"
+      ]
+    },
+    {
+      "rule": "Vêtements portés aux pieds",
+      "odd": "Casquette",
+      "others": [
+        "Baskets",
+        "Chaussettes",
+        "Sandales"
+      ]
+    },
+    {
+      "rule": "Objets qui écrivent à l'encre",
+      "odd": "Crayon à papier",
+      "others": [
+        "Stylo bille",
+        "Feutre",
+        "Stylo plume"
+      ]
+    }
+  ],
+  "date": "2026-12-23",
+  "engine": "odd-one-out"
+}
