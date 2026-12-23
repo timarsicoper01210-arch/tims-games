@@ -1,0 +1,39 @@
+{
+  "title": "Qui attend le plus longtemps ?",
+  "theme": "gestations animales",
+  "hook": "Le plus court dure moins de deux semaines… tu trouves lequel avant moi ? 🐾",
+  "question": "Laquelle dure le plus longtemps ?",
+  "unit": "jours",
+  "items": [
+    {
+      "label": "Éléphant d'Afrique",
+      "value": 645
+    },
+    {
+      "label": "Girafe",
+      "value": 450
+    },
+    {
+      "label": "Humain",
+      "value": 280
+    },
+    {
+      "label": "Chien",
+      "value": 63
+    },
+    {
+      "label": "Lapin",
+      "value": 31
+    },
+    {
+      "label": "Souris",
+      "value": 20
+    },
+    {
+      "label": "Opossum",
+      "value": 13
+    }
+  ],
+  "date": "2026-12-23",
+  "engine": "duel"
+}
