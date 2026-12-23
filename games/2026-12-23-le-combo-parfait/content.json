@@ -1,0 +1,34 @@
+{
+  "title": "Le combo parfait",
+  "theme": "Fast-food",
+  "hook": "Deux ingrédients, et le plat change de nom… tu devines lequel ? 🍔",
+  "recipes": [
+    {
+      "a": "🍞 Pain",
+      "b": "🥩 Steak",
+      "result": "🍔 Burger"
+    },
+    {
+      "a": "🥔 Patate",
+      "b": "🔥 Feu",
+      "result": "🍟 Frites"
+    },
+    {
+      "a": "🍔 Burger",
+      "b": "🍟 Frites",
+      "result": "🍽️ Menu"
+    },
+    {
+      "a": "🥛 Lait",
+      "b": "🍫 Cacao",
+      "result": "🥤 Shake"
+    },
+    {
+      "a": "🍽️ Menu",
+      "b": "🥤 Shake",
+      "result": "🎉 Combo"
+    }
+  ],
+  "date": "2026-12-23",
+  "engine": "fusion"
+}
