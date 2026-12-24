@@ -1,0 +1,89 @@
+{
+  "title": "Le quiz du métro",
+  "theme": "métro et transports urbains",
+  "hook": "Celui sur la station fantôme, personne ne le trouve… et toi ? 🚇",
+  "questions": [
+    {
+      "q": "Dans quelle ville a ouvert le tout premier métro du monde, en 1863 ?",
+      "choices": [
+        "Paris",
+        "Londres",
+        "New York",
+        "Berlin"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quelle couleur domine le célèbre logo du métro de Londres ?",
+      "choices": [
+        "Rouge",
+        "Vert",
+        "Jaune",
+        "Noir"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Comment appelle-t-on la carte du métro qui déforme les distances ?",
+      "choices": [
+        "Carte marine",
+        "Plan schématique",
+        "Plan cadastral",
+        "Carte topographique"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quel animal donne son surnom au métro de New York dans les films ?",
+      "choices": [
+        "Le pigeon",
+        "Le rat",
+        "Le chat",
+        "Le renard"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Que signifie le sigle RER en Île-de-France ?",
+      "choices": [
+        "Réseau Express Régional",
+        "Rail Est Rapide",
+        "Route Et Rail",
+        "Réseau Étendu Routier"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Comment appelle-t-on une station de métro fermée au public ?",
+      "choices": [
+        "Station pilote",
+        "Station fantôme",
+        "Station relais",
+        "Station mère"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quel métro est connu pour ses stations ornées de lustres et de mosaïques ?",
+      "choices": [
+        "Moscou",
+        "Lisbonne",
+        "Oslo",
+        "Dublin"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sur quel principe fonctionne un tourniquet de métro ?",
+      "choices": [
+        "Il pèse les sacs",
+        "Il scanne le visage",
+        "Il valide un titre",
+        "Il compte les pas"
+      ],
+      "answer": 2
+    }
+  ],
+  "date": "2026-12-24",
+  "engine": "quiz"
+}
