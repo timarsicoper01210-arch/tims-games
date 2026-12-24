@@ -1,0 +1,45 @@
+{
+  "title": "Quatuors du bricolage",
+  "theme": "Le bricolage",
+  "hook": "Un mot n'est pas dans la famille qu'on croit. Tu le repères ? 🔧",
+  "groups": [
+    {
+      "label": "Outils à main",
+      "items": [
+        "Tournevis",
+        "Pince",
+        "Scie",
+        "Burin"
+      ]
+    },
+    {
+      "label": "Fixations",
+      "items": [
+        "Vis",
+        "Clou",
+        "Cheville",
+        "Rivet"
+      ]
+    },
+    {
+      "label": "On les mesure",
+      "items": [
+        "Niveau",
+        "Mètre",
+        "Équerre",
+        "Fil à plomb"
+      ]
+    },
+    {
+      "label": "Ça se ponce",
+      "items": [
+        "Papier verre",
+        "Lime",
+        "Râpe",
+        "Cale"
+      ]
+    }
+  ],
+  "date": "2026-12-24",
+  "engine": "quatuors"
+}
