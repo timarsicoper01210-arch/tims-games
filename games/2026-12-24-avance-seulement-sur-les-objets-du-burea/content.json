@@ -1,0 +1,22 @@
+{
+  "title": "Avance seulement sur les objets du bureau de poste",
+  "theme": "bureau de poste",
+  "hook": "Il y en a un que tout le monde rate. Tu le vois ? 👀",
+  "rule": "ce qu'on poste",
+  "good": [
+    "✉️",
+    "📮",
+    "📦",
+    "📬",
+    "🏷️"
+  ],
+  "bad": [
+    "🍕",
+    "🐕",
+    "🚲",
+    "🌵",
+    "🎸"
+  ],
+  "date": "2026-12-24",
+  "engine": "chemin"
+}
