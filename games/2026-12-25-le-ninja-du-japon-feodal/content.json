@@ -1,0 +1,14 @@
+{
+  "title": "Le ninja du Japon féodal",
+  "theme": "Japon ancien",
+  "hook": "Du plus discret au plus bruyant : tu le fais sans faute ?",
+  "items": [
+    "Ombre",
+    "Shuriken",
+    "Katana",
+    "Cheval",
+    "Tambour"
+  ],
+  "date": "2026-12-25",
+  "engine": "ranking"
+}
