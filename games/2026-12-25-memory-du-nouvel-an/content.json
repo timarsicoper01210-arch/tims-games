@@ -1,0 +1,17 @@
+{
+  "title": "Memory du nouvel an",
+  "theme": "soirée du nouvel an",
+  "hook": "Tu retrouves la dernière paire avant la fin du décompte ? 🎉",
+  "pairs": [
+    "🎉",
+    "🥂",
+    "🎆",
+    "⏰",
+    "🪩",
+    "🎊",
+    "🥳",
+    "🎈"
+  ],
+  "date": "2026-12-25",
+  "engine": "memory"
+}
