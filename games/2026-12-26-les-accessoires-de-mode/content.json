@@ -1,0 +1,33 @@
+{
+  "title": "Les accessoires de mode",
+  "theme": "mode",
+  "hook": "Tu trouves l'accessoire que je n'ai pas encore trouvé ? 👀",
+  "items": [
+    {
+      "word": "CHAPEAU",
+      "hint": "Couvre la tête et protège du soleil"
+    },
+    {
+      "word": "CEINTURE",
+      "hint": "Entoure la taille et sert à attacher les vêtements"
+    },
+    {
+      "word": "MONTRE",
+      "hint": "Indique l'heure et se porte au poignet"
+    },
+    {
+      "word": "PORTFOLIO",
+      "hint": "Accessoire élégant pour transporter des documents"
+    },
+    {
+      "word": "ECHARPE",
+      "hint": "Caché dans le sac, utile en hiver"
+    },
+    {
+      "word": "BROCHE",
+      "hint": "Se fixe sur un vêtement et sert de décoration"
+    }
+  ],
+  "date": "2026-12-26",
+  "engine": "scramble"
+}
