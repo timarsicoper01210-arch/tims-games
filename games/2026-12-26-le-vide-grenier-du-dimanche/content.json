@@ -1,0 +1,17 @@
+{
+  "title": "Le vide-grenier du dimanche",
+  "theme": "vide-grenier",
+  "hook": "Le dernier, personne ne le voit du premier coup 👀",
+  "words": [
+    "BROCANTE",
+    "VINYLE",
+    "CAGEOT",
+    "CARTON",
+    "TRESOR",
+    "BAZAR",
+    "PUCES",
+    "VAISSELLE"
+  ],
+  "date": "2026-12-26",
+  "engine": "word-search"
+}
