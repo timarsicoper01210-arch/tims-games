@@ -1,0 +1,41 @@
+{
+  "title": "Bruits qui trahissent la maison",
+  "theme": "Sons du quotidien",
+  "hook": "Le dernier, personne ne le devine du premier coup. Et toi ? 👀",
+  "pairs": [
+    {
+      "left": "BOUILLOIRE",
+      "right": "SIFFLEMENT"
+    },
+    {
+      "left": "PORTE",
+      "right": "GRINCEMENT"
+    },
+    {
+      "left": "MICRO-ONDES",
+      "right": "BIP"
+    },
+    {
+      "left": "ROBINET",
+      "right": "GOUTTE"
+    },
+    {
+      "left": "PARQUET",
+      "right": "CRAQUEMENT"
+    },
+    {
+      "left": "PERCEUSE",
+      "right": "VROMBI"
+    },
+    {
+      "left": "VERRE",
+      "right": "TINTEMENT"
+    },
+    {
+      "left": "BALLON",
+      "right": "CLAQUEMENT"
+    }
+  ],
+  "date": "2026-12-26",
+  "engine": "relie"
+}
