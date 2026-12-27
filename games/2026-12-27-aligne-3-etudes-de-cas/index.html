@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Aligne 3 : Études de cas — Aligne 3</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="description" content="Aligne 3 gratuit du jour : Études de cas. Quel est le bon ? C’est pas le plus évident.">
+<link rel="stylesheet" href="../../_shared/style.css">
+<style>
+.al-rule { font-weight:700; margin:0 0 10px; }
+.al-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; width:100%; }
+.al-cell { aspect-ratio:1; border:0; border-radius:12px; background:var(--card); color:var(--text); font-size:clamp(.6rem,3vw,.95rem); font-weight:700; line-height:1.15; padding:4px; cursor:pointer; overflow-wrap:anywhere; }
+.al-cell.ok { background:var(--ok); color:#111; }
+.al-cell.bad { background:#8d8d99; color:#fff; text-decoration:line-through; opacity:.75; }
+.al-cell.peek { background:#ffd166; color:#111; }
+.al-cell.win { outline:3px solid var(--accent); }
+.al-cell[disabled] { cursor:default; }
+.al-status { margin:10px 0 0; opacity:.8; }
+</style></head>
+<body><main id="game"></main>
+<script src="../../_shared/runtime-core.js"></script><script src="../../_shared/runtime.js"></script>
+<script src="logic.js"></script><script src="game.js"></script></body></html>

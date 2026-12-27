@@ -1,0 +1,27 @@
+{
+  "title": "Aligne 3 : Études de cas",
+  "theme": "Études de cas",
+  "hook": "Quel est le bon ? C’est pas le plus évident.",
+  "rule": "ces cas sont réels",
+  "good": [
+    "Mémoire",
+    "Dossier",
+    "Analyse",
+    "Recherche",
+    "Rapport",
+    "Étude"
+  ],
+  "bad": [
+    "Fable",
+    "Légende",
+    "Conte",
+    "Mythe",
+    "Rumeur",
+    "Invention",
+    "Fiction",
+    "Hypothèse",
+    "Lore"
+  ],
+  "date": "2026-12-27",
+  "engine": "aligne"
+}
