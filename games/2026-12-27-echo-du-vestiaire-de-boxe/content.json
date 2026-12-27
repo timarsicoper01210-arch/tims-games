@@ -1,0 +1,15 @@
+{
+  "title": "Écho du vestiaire de boxe",
+  "theme": "Le vestiaire de boxe",
+  "hook": "Ta mémoire encaisse combien de rounds avant le KO ? 🥊",
+  "items": [
+    "🥊",
+    "🔔",
+    "🩹",
+    "🧤",
+    "⏱️",
+    "🏆"
+  ],
+  "date": "2026-12-27",
+  "engine": "echo"
+}
