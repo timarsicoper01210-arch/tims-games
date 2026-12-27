@@ -1,0 +1,41 @@
+{
+  "title": "L'addition du coiffeur",
+  "theme": "salon de coiffure",
+  "hook": "Trois totaux à faire tomber pile : tu craques avant le dernier ? ✂️",
+  "items": [
+    {
+      "name": "Shampoing",
+      "price": 6
+    },
+    {
+      "name": "Coupe",
+      "price": 25
+    },
+    {
+      "name": "Brushing",
+      "price": 18
+    },
+    {
+      "name": "Coloration",
+      "price": 45
+    },
+    {
+      "name": "Barbe",
+      "price": 12
+    },
+    {
+      "name": "Mèches",
+      "price": 55
+    },
+    {
+      "name": "Laque",
+      "price": 9
+    },
+    {
+      "name": "Pourboire",
+      "price": 3
+    }
+  ],
+  "date": "2026-12-27",
+  "engine": "compte-juste"
+}
