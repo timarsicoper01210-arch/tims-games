@@ -1,0 +1,49 @@
+{
+  "title": "Qui suis-je ? Le refuge perché",
+  "theme": "La cabane dans les arbres",
+  "hook": "Trois indices, un seul nom. Tu trouves le dernier avant moi ? 🌲",
+  "enigmes": [
+    {
+      "indice1": "Je monte sans moteur et je grince un peu.",
+      "indice2": "Mes barreaux s'appuient contre le tronc.",
+      "indice3": "On me grimpe pour atteindre la plateforme.",
+      "reponse": "L'échelle",
+      "piege1": "La poulie",
+      "piege2": "Le hamac"
+    },
+    {
+      "indice1": "Je tourne autour d'un axe pour alléger les charges.",
+      "indice2": "Une corde glisse dans ma gorge rainurée.",
+      "indice3": "Je hisse le panier jusqu'à la cabane.",
+      "reponse": "La poulie",
+      "piege1": "Le treuil",
+      "piege2": "La corde"
+    },
+    {
+      "indice1": "Je pars du tronc et je m'éloigne vers la lumière.",
+      "indice2": "Mes cernes racontent les saisons comme le tronc.",
+      "indice3": "Le plancher de la cabane repose sur moi.",
+      "reponse": "La branche",
+      "piege1": "La racine",
+      "piege2": "L'écorce"
+    },
+    {
+      "indice1": "Je protège sans jamais bouger d'un centimètre.",
+      "indice2": "Mes fibres se fendent avec le temps et le gel.",
+      "indice3": "Je recouvre le tronc d'une peau rugueuse.",
+      "reponse": "L'écorce",
+      "piege1": "La sève",
+      "piege2": "La mousse"
+    },
+    {
+      "indice1": "Je n'ai ni racines ni fleurs, mais je verdis la pierre.",
+      "indice2": "Je me réveille dès qu'une pluie me trempe.",
+      "indice3": "Je forme un tapis doux au pied des arbres.",
+      "reponse": "La mousse",
+      "piege1": "Le lichen",
+      "piege2": "La fougère"
+    }
+  ],
+  "date": "2026-12-28",
+  "engine": "qui-suis-je"
+}
