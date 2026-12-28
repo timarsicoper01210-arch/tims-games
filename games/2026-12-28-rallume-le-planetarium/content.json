@@ -1,0 +1,18 @@
+{
+  "title": "Rallume le planétarium",
+  "theme": "Le planétarium",
+  "hook": "Une lampe reste éteinte et personne ne la voit… toi non plus ? 🔭",
+  "cells": [
+    "🔭",
+    "🪐",
+    "🌙",
+    "☄️",
+    "🌌",
+    "🛰️",
+    "⭐",
+    "🌠",
+    "🧑‍🚀"
+  ],
+  "date": "2026-12-28",
+  "engine": "lampes"
+}
