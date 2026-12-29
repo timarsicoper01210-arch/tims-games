@@ -1,0 +1,51 @@
+{
+  "title": "Électronique ou Nature ?",
+  "theme": "Objets technos vs éléments naturels",
+  "hook": "Le mélange est parfait, trie sans hésiter 🌱⚡",
+  "categoryA": "Électronique",
+  "categoryB": "Nature",
+  "items": [
+    {
+      "label": "Lampe de poche",
+      "side": "A"
+    },
+    {
+      "label": "Chêne",
+      "side": "B"
+    },
+    {
+      "label": "Radio",
+      "side": "A"
+    },
+    {
+      "label": "Pommier",
+      "side": "B"
+    },
+    {
+      "label": "Câble",
+      "side": "A"
+    },
+    {
+      "label": "Montagne",
+      "side": "B"
+    },
+    {
+      "label": "Écran",
+      "side": "A"
+    },
+    {
+      "label": "Plage",
+      "side": "B"
+    },
+    {
+      "label": "Batterie",
+      "side": "A"
+    },
+    {
+      "label": "Forêt",
+      "side": "B"
+    }
+  ],
+  "date": "2026-12-29",
+  "engine": "tri"
+}
