@@ -1,0 +1,33 @@
+{
+  "title": "Mot mystère : les jeux vidéo",
+  "theme": "jeux vidéo",
+  "hook": "Tu croises les doigts pour ce mot à 8 lettres… mais tu le connais par cœur ?",
+  "words": [
+    {
+      "word": "CONSOLE",
+      "hint": "Machine où on branche les manettes et les jeux"
+    },
+    {
+      "word": "LEVEL",
+      "hint": "Étape à franchir dans un jeu d'aventure"
+    },
+    {
+      "word": "POWERUP",
+      "hint": "Objet qui booste ta force ou ta vitesse"
+    },
+    {
+      "word": "SCORE",
+      "hint": "Nombre qui montre ta performance"
+    },
+    {
+      "word": "BOSS",
+      "hint": "Dernier ennemi à battre dans un niveau"
+    },
+    {
+      "word": "MARIO",
+      "hint": "Personnage rouge qui saute sur des blocs"
+    }
+  ],
+  "date": "2026-12-29",
+  "engine": "mot-mystere"
+}
