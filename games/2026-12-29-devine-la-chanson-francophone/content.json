@@ -1,0 +1,79 @@
+{
+  "title": "Devine la chanson francophone",
+  "theme": "chansons francophones",
+  "hook": "Tu chantes déjà dans ta tête 🎤",
+  "questions": [
+    {
+      "q": "💃🕺",
+      "choices": [
+        "Alors on danse",
+        "Papaoutai",
+        "Formidable",
+        "Tous les mêmes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "👨❓",
+      "choices": [
+        "Alors on danse",
+        "Formidable",
+        "Papaoutai",
+        "Santé"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🍒⏰",
+      "choices": [
+        "Les Feuilles mortes",
+        "Le Temps des cerises",
+        "La Vie en rose",
+        "Ne me quitte pas"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "🚢🌊",
+      "choices": [
+        "Alouette",
+        "Frère Jacques",
+        "Au clair de la lune",
+        "Il était un petit navire"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "🌙🕯️",
+      "choices": [
+        "Au clair de la lune",
+        "Frère Jacques",
+        "Sur le pont d’Avignon",
+        "Alouette"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "🍂💀",
+      "choices": [
+        "Le Temps des cerises",
+        "La Vie en rose",
+        "Les Feuilles mortes",
+        "Ne me quitte pas"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "🐦🪶",
+      "choices": [
+        "Frère Jacques",
+        "Alouette",
+        "Au clair de la lune",
+        "Il était un petit navire"
+      ],
+      "answer": 1
+    }
+  ],
+  "date": "2026-12-29",
+  "engine": "emoji-guess"
+}
