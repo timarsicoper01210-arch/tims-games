@@ -1,0 +1,15 @@
+{
+  "title": "Code secret : La collection du geek",
+  "theme": "Objets de collection",
+  "hook": "Six objets, un code secret : qui les reconnaît tous en un coup d'œil ?",
+  "symbols": [
+    "🕹️",
+    "🎮",
+    "📦",
+    "🕶️",
+    "👾",
+    "🎧"
+  ],
+  "date": "2026-12-30",
+  "engine": "code-secret"
+}
