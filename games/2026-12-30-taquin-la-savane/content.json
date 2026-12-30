@@ -1,0 +1,17 @@
+{
+  "title": "Taquin : la savane",
+  "theme": "Animaux de la savane",
+  "hook": "La savane est partie en vrac 🦁 Tu la remets en place sans t'énerver ?",
+  "tiles": [
+    "🦁",
+    "🐘",
+    "🦒",
+    "🦓",
+    "🦏",
+    "🐆",
+    "🦛",
+    "🦍"
+  ],
+  "date": "2026-12-30",
+  "engine": "taquin"
+}
