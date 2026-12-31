@@ -1,0 +1,43 @@
+{
+  "title": "Plus haut que tu ne crois",
+  "theme": "hauteur des monuments célèbres",
+  "hook": "Le Christ Rédempteur ou la tour de Pise : lequel est le plus haut ? 🗼",
+  "question": "Lequel est le plus haut ?",
+  "unit": "m",
+  "items": [
+    {
+      "label": "Burj Khalifa",
+      "value": 828
+    },
+    {
+      "label": "Tokyo Skytree",
+      "value": 634
+    },
+    {
+      "label": "Empire State (toit)",
+      "value": 381
+    },
+    {
+      "label": "Tour Eiffel",
+      "value": 330
+    },
+    {
+      "label": "Big Ben (tour Elizabeth)",
+      "value": 96
+    },
+    {
+      "label": "Tour de Pise",
+      "value": 56
+    },
+    {
+      "label": "Arc de Triomphe",
+      "value": 50
+    },
+    {
+      "label": "Christ Rédempteur (statue)",
+      "value": 30
+    }
+  ],
+  "date": "2026-12-31",
+  "engine": "duel"
+}
