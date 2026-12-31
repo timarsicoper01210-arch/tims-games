@@ -1,0 +1,22 @@
+{
+  "title": "Ne pose le pied que sur les engins à roues",
+  "theme": "Le skatepark",
+  "hook": "Un seul truc n'a pas de roues et te fait tomber. Tu le vois ? 👀",
+  "rule": "les engins à roues",
+  "good": [
+    "🛹",
+    "🛴",
+    "🚲",
+    "🏍️",
+    "🛵"
+  ],
+  "bad": [
+    "🧢",
+    "👟",
+    "🎒",
+    "🎧",
+    "🥤"
+  ],
+  "date": "2026-12-31",
+  "engine": "chemin"
+}
