@@ -1,0 +1,63 @@
+{
+  "title": "Trois pièces de puzzle et un intrus",
+  "theme": "Casse-têtes et jeux de patience",
+  "hook": "Trois vont ensemble, le dernier trahit tout le monde. Lequel ? 🧩",
+  "rounds": [
+    {
+      "rule": "Jeux de cartes",
+      "odd": "Dominos",
+      "others": [
+        "Belote",
+        "Tarot",
+        "Rami"
+      ]
+    },
+    {
+      "rule": "Casse-têtes en bois",
+      "odd": "Mots croisés",
+      "others": [
+        "Casse-tête chinois",
+        "Serpent magique",
+        "Tangram"
+      ]
+    },
+    {
+      "rule": "Jeux de plateau à pions",
+      "odd": "Fléchettes",
+      "others": [
+        "Dames",
+        "Échecs",
+        "Backgammon"
+      ]
+    },
+    {
+      "rule": "Jeux de lettres",
+      "odd": "Sudoku",
+      "others": [
+        "Scrabble",
+        "Pendu",
+        "Anagrammes"
+      ]
+    },
+    {
+      "rule": "Pièces du jeu d'échecs",
+      "odd": "Joker",
+      "others": [
+        "Cavalier",
+        "Tour",
+        "Fou"
+      ]
+    },
+    {
+      "rule": "Jeux d'adresse et d'équilibre",
+      "odd": "Solitaire",
+      "others": [
+        "Mikado",
+        "Jenga",
+        "Bilboquet"
+      ]
+    }
+  ],
+  "date": "2026-12-31",
+  "engine": "odd-one-out"
+}
