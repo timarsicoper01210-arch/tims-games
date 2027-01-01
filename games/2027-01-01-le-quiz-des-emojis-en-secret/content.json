@@ -1,0 +1,89 @@
+{
+  "title": "Le quiz des emojis en secret",
+  "theme": "langage des emojis",
+  "hook": "Tu devines ce que ces emojis cachent ? 👀",
+  "questions": [
+    {
+      "q": "Quel pays est représenté par l'emoji 🇷🇺 ?",
+      "choices": [
+        "Russie",
+        "Roumanie",
+        "République tchèque",
+        "Rouanda"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel sport est symbolisé par l'emoji 🏀 ?",
+      "choices": [
+        "Football",
+        "Basketball",
+        "Tennis",
+        "Hockey"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Quel animal est représenté par l'emoji 🐾 ?",
+      "choices": [
+        "Chien",
+        "Chat",
+        "Lion",
+        "Chameau"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel instrument de musique est l'emoji 🎻 ?",
+      "choices": [
+        "Guitare",
+        "Piano",
+        "Violon",
+        "Flûte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel fruit est représenté par l'emoji 🍎 ?",
+      "choices": [
+        "Pomme",
+        "Poire",
+        "Abricot",
+        "Pêche"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel élément de la nature est l'emoji 🌊 ?",
+      "choices": [
+        "Mer",
+        "Pluie",
+        "Neige",
+        "Feu"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel animal est représenté par l'emoji 🐟 ?",
+      "choices": [
+        "Poisson",
+        "Lamantin",
+        "Cétacé",
+        "Requin"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Quel objet est symbolisé par l'emoji 🎁 ?",
+      "choices": [
+        "Cadeau",
+        "Livres",
+        "Bougie",
+        "Coffre"
+      ],
+      "answer": 0
+    }
+  ],
+  "date": "2027-01-01",
+  "engine": "quiz"
+}
