@@ -1,0 +1,45 @@
+{
+  "title": "Quatuors de la piscine municipale",
+  "theme": "La piscine municipale",
+  "hook": "Tout semble évident... et puis il y a cette famille piège. Tu la vois ? 🏊",
+  "groups": [
+    {
+      "label": "Nages de compétition",
+      "items": [
+        "Crawl",
+        "Brasse",
+        "Papillon",
+        "Dos crawlé"
+      ]
+    },
+    {
+      "label": "Ça flotte pour apprendre",
+      "items": [
+        "Frite",
+        "Bouée",
+        "Planche",
+        "Brassards"
+      ]
+    },
+    {
+      "label": "Dans le sac de piscine",
+      "items": [
+        "Serviette",
+        "Bonnet",
+        "Lunettes",
+        "Tongs"
+      ]
+    },
+    {
+      "label": "Au bord du bassin",
+      "items": [
+        "Plongeoir",
+        "Toboggan",
+        "Échelle",
+        "Pédiluve"
+      ]
+    }
+  ],
+  "date": "2027-01-01",
+  "engine": "quatuors"
+}
