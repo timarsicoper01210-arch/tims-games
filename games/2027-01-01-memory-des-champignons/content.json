@@ -1,0 +1,17 @@
+{
+  "title": "Memory des champignons",
+  "theme": "champignons",
+  "hook": "Personne ne retrouve la dernière paire du premier coup… et toi ? 🍄",
+  "pairs": [
+    "🍄",
+    "🌳",
+    "🧺",
+    "🌧️",
+    "🐌",
+    "🔦",
+    "🥾",
+    "🍂"
+  ],
+  "date": "2027-01-01",
+  "engine": "memory"
+}
