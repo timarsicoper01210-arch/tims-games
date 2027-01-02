@@ -1,0 +1,14 @@
+{
+  "title": "Profondeur des océans",
+  "theme": "Plongée en profondeur",
+  "hook": "Du moins profond au plus profond... tu le fais sans faute ?",
+  "items": [
+    "Piscine",
+    "Masque et tuba",
+    "Bouteille de plongée",
+    "Épave du Titanic",
+    "Fosse des Mariannes"
+  ],
+  "date": "2027-01-02",
+  "engine": "ranking"
+}
