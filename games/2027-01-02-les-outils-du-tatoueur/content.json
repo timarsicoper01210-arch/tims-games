@@ -1,0 +1,19 @@
+{
+  "title": "Les outils du tatoueur",
+  "theme": "Salon de tatouage",
+  "hook": "Un seul détail change entre les deux… tu le vois du premier coup ? 🖋️",
+  "symboles": [
+    "💉",
+    "🖊️",
+    "🧤",
+    "🧴",
+    "🩹",
+    "🪑",
+    "💀",
+    "🌹",
+    "🔦",
+    "🧼"
+  ],
+  "date": "2027-01-02",
+  "engine": "differences"
+}
